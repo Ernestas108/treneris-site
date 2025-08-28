@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="lt">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asmeninis treneris – pajusk progresą</title>
+    <meta name="description" content="Asmeninis treneris: planai, mityba, saugi technika. Treniruotės salėje ir nuotoliu.">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+    <div class="container nav">
+        <div class="brand">Asmeninis <strong>treneris</strong></div>
+        <nav class="menu">
+            <a href="#about">Apie</a>
+            <a href="#services">Paslaugos</a>
+            <a href="#price">Kainos</a>
+            <a href="#contact" class="btn">Susisiekti</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container hero-inner">
+        <h1>Progresas be traumų</h1>
+        <p>Kiekviena treniruotė – pagal tavo tikslą ir sveikatą. Planas, mityba, technika.</p>
+        <div class="cta">
+            <a class="btn js-phone"></a>
+            <a class="btn-outline js-email"></a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="container grid-2">
+        <div>
+            <h2>Apie mane</h2>
+            <p>Esu sertifikuotas asmeninis treneris. Dirbu su pradedančiais ir pažengusiais,
+                dėmesys – saugiai technikai, progresui ir gerai savijautai.</p>
+            <ul class="ticks">
+                <li>Individualūs planai ir periodizacija</li>
+                <li>Mitybos gairės – aiškiai ir praktiškai</li>
+                <li>Technikos korekcijos ir prevencija</li>
+            </ul>
+        </div>
+        <div>
+            <img src="img/treneris-hero.jpg" alt="Treneris dirba su kliente sporto salėje" class="photo">
+        </div>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <div class="container">
+        <h2>Paslaugos</h2>
+        <div class="cards">
+            <article class="card">
+                <h3>Asmeninės treniruotės</h3>
+                <p>1–1 gyvai salėje. Technika, progresas, motyvacija.</p>
+            </article>
+            <article class="card">
+                <h3>Planai + nuotolis</h3>
+                <p>Savaitiniai planai, mityba, video korekcijos, palaikymas.</p>
+            </article>
+            <article class="card">
+                <h3>Technikos peržiūra</h3>
+                <p>1 val. technikos auditas ir korekcijų planas.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section id="price" class="price">
+    <div class="container">
+        <h2>Kainos</h2>
+        <div class="price-grid">
+            <div class="box">
+                <h4>Asmeninė</h4>
+                <p class="amt">nuo €35 / val.</p>
+                <p>Gyvai salėje, su planu ir korekcijom.</p>
+            </div>
+            <div class="box">
+                <h4>Nuotolinė</h4>
+                <p class="amt">nuo €69 / mėn.</p>
+                <p>Planai, mitybos gairės, palaikymas, video peržiūra.</p>
+            </div>
+            <div class="box">
+                <h4>Technikos peržiūra</h4>
+                <p class="amt">€45</p>
+                <p>60 min. praktika ir korekcijos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <div class="container grid-2">
+        <div>
+            <h2>Kontaktai</h2>
+            <p><strong>Telefonas:</strong> <a class="js-phone"></a></p>
+            <p><strong>El. paštas:</strong> <a class="js-email"></a></p>
+            <p><strong>Vieta:</strong> Vilnius, sporto salė pagal susitarimą</p>
+        </div>
+        <form class="card" action="https://formspree.io/f/your-id" method="POST">
+            <h3>Parašykite žinutę</h3>
+            <input type="text" name="name" placeholder="Jūsų vardas" required />
+            <input type="email" name="email" placeholder="El. paštas" required />
+            <input type="tel" name="phone" placeholder="+370..." />
+            <textarea name="message" rows="5" placeholder="Trumpai apie tikslą" required></textarea>
+            <button class="btn" type="submit">Siųsti</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container foot">
+        <div>© <span id="y"></span> Asmeninis treneris</div>
+        <div>Skambink: <a class="js-phone"></a> • El. paštas: <a class="js-email"></a></div>
+    </div>
+</footer>
+
+<!-- (nebūtina) SEO JSON-LD – el. paštą ir tel. perrašys script.js -->
+<script id="org-jsonld" type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Asmeninis treneris",
+        "address": {"addressLocality":"Vilnius","addressCountry":"LT"},
+        "telephone": "+37000000000",
+        "email": "info@example.com"
+    }
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
